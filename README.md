@@ -10,7 +10,7 @@
   <a href="https://linkedin.com/in/carlos-lopez-montero-data">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:ccalinn@gmail.com">
+  <a href="mailto:clopezm@hprimec.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Lima%2C%20Perú-📍-10B981?style=for-the-badge" />
@@ -119,7 +119,7 @@ Si estás evaluando una **inversión inmobiliaria**, tienes un **desafío de dat
     <img src="https://img.shields.io/badge/Conecta%20en%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
-  <a href="mailto:ccalinn@gmail.com">
+  <a href="mailto:clopezm@hprimec.com">
     <img src="https://img.shields.io/badge/Escríbeme%20un%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
